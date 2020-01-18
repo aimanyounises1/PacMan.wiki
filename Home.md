@@ -32,3 +32,13 @@ MyGameGui: this class is the class that draw the robots and the fruits and runs 
 KML_Logger: this class writes and save the kml files after we finish the game
 
 
+
+
+## How to start the game:
+
+first of all you choose the game server (map) and then you choose if you want to play manually or automatically 
+if you choose manual you have to add a robot by choosing add robot option then you move the robots by clicking on it and choosing the destination node
+if you choose auto the game starts playing by it self you can also add robots to the game by choosing add robot option
+
+
+
