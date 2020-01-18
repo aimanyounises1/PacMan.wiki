@@ -1,35 +1,38 @@
 Welcome to the Ex3 wiki!
-this project allows us to creat a directed graph containing nodes and edges and also is we are able to use multiple algorithims on this graph for instance we can calculate the shortest path weight and list between two nodes, create nodes, connect two nodes, check if the graph is conneceted.....
+this project allows you to play a game similar  to pacman where you choose a server to play on and then you can either direct robots to eat as much fruits as possible or you can choose to direct them automatically
 
 
 # dataStructres:
-NodeData: This is one of the basic objects in my project, creating graph nodes and handling it.
 
-EdgeData:This is one of the basic objects in my project, creating graph edges and handling it.
+[NodeData:](https://github.com/aimanyounises1/Ex3/wiki/NodeData) This is one of the basic objects in my project, creating graph nodes and handling it.
 
-DGraph: This is the main data structure in my project, containing the nodes and the edges. Able to make changes in the node and make new edges.
+[EdgeData:](https://github.com/aimanyounises1/Ex3/wiki/EdgeData)This is one of the basic objects in my project, creating graph edges and handling it.
+
+[DGraph:](https://github.com/aimanyounises1/Ex3/wiki/DGraph) This is the main data structure in my project, containing the nodes and the edges. Able to make changes in the node and make new edges.
 
 
 
 # Algorithmis :
-Graph_Algo: this class has multiple algorithims for a directed graph such as shortest path
-Game_Algo: this class has multiple algorithims to help us make the game run optimally
+
+[Graph_Algo:](https://github.com/aimanyounises1/Ex3/wiki/Graph_Algo) this class has multiple algorithims for a directed graph such as shortest path
+
+[Game_Algo:](https://github.com/aimanyounises1/Ex3/wiki/Game_Algo) this class has multiple algorithims to help us make the game run optimally
 
 
 # Elements:
-Fruits: this class represents the fruits that are in the game
+[Fruits:](https://github.com/aimanyounises1/Ex3/wiki/Fruits) this class represents the fruits that are in the game
 
-Robots: this class represents the robots that are in the game
+[Robots:](https://github.com/aimanyounises1/Ex3/wiki/Robots) this class represents the robots that are in the game
 
-Fruits_Algo: this class allows us to preform mltiple algorithms on the fruits
+[Fruits_Algo:](https://github.com/aimanyounises1/Ex3/wiki/Fruits_Algo) this class allows us to preform mltiple algorithms on the fruits
 
-Robots_Algo: this class allows us to preform mltiple algorithms on the robots
+[Robots_Algo](https://github.com/aimanyounises1/Ex3/wiki/Robots_Algo) this class allows us to preform mltiple algorithms on the robots
 
 
 
 # gameclient:
-MyGameGui: this class is the class that draw the robots and the fruits and runs our game
-KML_Logger: this class writes and save the kml files after we finish the game
+[MyGameGui](https://github.com/aimanyounises1/Ex3/wiki/MyGameGui) this class is the class that draw the robots and the fruits and runs our game
+[KML_Logger:](https://github.com/aimanyounises1/Ex3/wiki/KML_Logger) this class writes and save the kml files after we finish the game
 
 
 
