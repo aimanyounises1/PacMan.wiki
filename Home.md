@@ -17,19 +17,12 @@ Game_Algo: this class has multiple algorithims to help us make the game run opti
 
 
 # Elements:
-Fruit: this class represents the fruits that are in the game
-Robot: this class represents the robots that are in the game
-Fruits: this class allows us to create a list of fruits that are read from a json string
-Fruits: this class allows us to create a list of robots that are read from a json string
+Fruits: this class represents the fruits that are in the game
+Robots: this class represents the robots that are in the game
 Fruits_Algo: this class allows us to preform mltiple algorithms on the fruits
 Robots_Algo: this class allows us to preform mltiple algorithms on the robots
 
 
-
-
-
-# gui:
-GUI: this class allows us to draw the graph we're working on, add nodes,connect edges and use algorithms that are contained in Graph_Algo
 
 # gameclient:
 MyGameGui: this class is the class that draw the robots and the fruits and runs our game
