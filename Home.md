@@ -18,8 +18,11 @@ Game_Algo: this class has multiple algorithims to help us make the game run opti
 
 # Elements:
 Fruits: this class represents the fruits that are in the game
+
 Robots: this class represents the robots that are in the game
+
 Fruits_Algo: this class allows us to preform mltiple algorithms on the fruits
+
 Robots_Algo: this class allows us to preform mltiple algorithms on the robots
 
 
