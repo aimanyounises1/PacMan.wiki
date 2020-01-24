@@ -42,7 +42,16 @@ this project allows you to play a game similar  to pacman where you choose a ser
 first of all you need to import the external jars in the lib folder to the project and then you run the executable jar pacman in the project folder after that a window of the game will appear then you can choose the game server (map) and then you choose if you want to play manually or automatically 
 if you choose manual you have to add a robot by choosing add robot option then you move the robots by clicking on it and choosing the destination node
 if you choose auto the game starts playing by it self you can also add robots to the game by choosing add robot option
-after the game is finished you have to wait alittle bit(10-15 mintes) then a window will appear that shows all the ids,scores and moves of the class mates
+you can also choose the option to see you place in the game against your classmates and also your highest score and how many game you played 
+
+
+![game image](https://github.com/aimanyounises1/Ex3/issues/2#issue-554876834)
+
+
+
+
+
+
 
 
 
