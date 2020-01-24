@@ -45,7 +45,8 @@ if you choose auto the game starts playing by it self you can also add robots to
 you can also choose the option to see you place in the game against your classmates and also your highest score and how many game you played 
 
 
-![game image](https://github.com/aimanyounises1/Ex3/issues/2#issue-554876834)
+![Untitled](https://user-images.githubusercontent.com/57544654/73092296-00cba380-3ee5-11ea-80ed-cc6043800125.png)
+
 
 
 
